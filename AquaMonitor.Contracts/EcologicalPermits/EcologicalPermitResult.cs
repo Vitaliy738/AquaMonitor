@@ -1,0 +1,6 @@
+using AquaMonitor.Domain.Aggregates.EcologicalPermitAggregate;
+using AquaMonitor.Domain.Aggregates.MonitoringSubjectsAggregate;
+
+namespace AquaMonitor.Contracts.EcologicalPermits;
+
+public record EcologicalPermitResult(EcologicalPermit EcologicalPermit, MonitoringSubject MonitoringSubject);

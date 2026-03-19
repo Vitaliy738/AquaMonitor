@@ -1,0 +1,11 @@
+@host = http://localhost:5145
+@token = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJBcXVhTW9uaXRvci5Eb21haW4uQWdncmVnYXRlcy5Vc2VyQWdncmVnYXRlLlZhbHVlT2JqZWN0LlVzZXJJZCIsImdpdmVuX25hbWUiOiJWaXRhbGl5IiwiZmFtaWx5X25hbWUiOiJTb3Jva2luIiwianRpIjoiMzJhZWI2YTYtOWQ0My00NWViLWI1ZjEtNTZhOWJmNWMxZWE0IiwiZXhwIjoxNzcxMTc4NDQ5LCJpc3MiOiJBcXVhTW9uaXRvciIsImF1ZCI6IkFxdWFNb25pdG9yIn0.T7dalw7IKqj8B_MYFRqHCP-PzGr2mXDV2Xg-BUPMGfw
+
+POST {{host}}/RiverBasins
+Content-Type: application/json
+Authorization: Bearer {{token}}
+
+{
+  "Name": "Дніпро",
+  "Description": "Головна водна артерія"
+}

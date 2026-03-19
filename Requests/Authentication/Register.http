@@ -1,0 +1,45 @@
+@host = http://localhost:5145
+
+### 1. Національний рівень (Міндовкілля)
+POST {{host}}/auth/register
+Content-Type: application/json
+
+{
+  "FirstName": "Адмін",
+  "LastName": "Національний",
+  "Email": "admin@mindovkillia.gov.ua",
+  "Password": "Password123"
+}
+
+### 2. Басейновий рівень (БУВР)
+POST {{host}}/auth/register
+Content-Type: application/json
+
+{
+  "FirstName": "Адмін",
+  "LastName": "Басейновий",
+  "Email": "buvr@water.gov.ua",
+  "Password": "Password123"
+}
+
+### 3. Рівень виконання (Лабораторія)
+POST {{host}}/auth/register
+Content-Type: application/json
+
+{
+  "FirstName": "Спеціаліст",
+  "LastName": "Лабораторії",
+  "Email": "lab@eco.gov.ua",
+  "Password": "Password123"
+}
+
+### 4. Рівень природокористувача (Підприємство)
+POST {{host}}/auth/register
+Content-Type: application/json
+
+{
+  "FirstName": "Представник",
+  "LastName": "Підприємства",
+  "Email": "zavod2@enterprise.com",
+  "Password": "Password123"
+}
